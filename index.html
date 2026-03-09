@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R Floorzz — Vloerverwarming voor elke vloer</title>
+    <meta name="description"
+        content="Vloerverwarming voor hout, beton en zandcement. Snelle montage, lage opbouw, hoge besparing. Configureer jouw vloerverwarming bij R Floorzz.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 301.94 109.44">
+                    <g class="brand">
+                        <path class="logo-accent"
+                            d="M30.62,0h-.84C20.34,0,10.91,.02,1.48,.02H0C.51,1.17,6.03,9.89,8.34,13.38c.55,.83,1.22,1.01,2.16,1.01,8.45-.01,16.89-.02,25.34-.02-2.12-4.75-3.87-9.55-5.23-14.37" />
+                        <path class="logo-white"
+                            d="M99.02,64.52c-12.78-2.37-40.92-13.68-47.34-24.35,1.49,0,2.55,.02,3.6,0,4.37-.08,8.74-.12,13.11-.26,4.36-.14,8.6-.99,12.41-3.19,7.55-4.34,11.92-11.19,10.55-20.5-.9-6.12-4.65-9.93-9.78-12.61C76.2,.81,70.27,.11,64.35,.07,54.1,0,43.84,0,33.59,0c1.4,4.82,3.19,9.62,5.37,14.37,8.87,0,17.74,0,26.61,.02,2.28,0,4.48,.49,6.44,1.81,2.56,1.74,2.95,5.73,.67,7.82-1.98,1.81-4.42,2.53-7.04,2.54-15.42,.03-30.84,.01-46.26,.01h-1.67c.46,.63,.7,1,.98,1.34,13.8,20.47,42.47,37.08,68.33,37.08l11.99-.02c.31-.01,.31-.38,.01-.46" />
+                        <path class="logo-accent"
+                            d="M281.37,63.69c0,.44,.39,.83,.83,.83h18.05c.48,0,.83-.39,.83-.83v-1.4c0-.44-.35-.83-.83-.83h-14.38v-.04l16.08-26.02v-.57c0-.44-.39-.83-.83-.83h-17.65c-.44,0-.83,.39-.83,.83v1.4c0,.44,.39,.83,.83,.83h13.73v.13l-15.82,25.72v.78Z" />
+                        <path class="logo-white"
+                            d="M110.01,63.69c0,.44,.35,.83,.83,.83h1.7c.44,0,.83-.39,.83-.83v-11.9h12.51c.44,0,.83-.39,.83-.83v-1.26c0-.44-.39-.83-.83-.83h-12.51v-11.94h14.65c.48,0,.83-.39,.83-.83v-1.26c0-.44-.35-.83-.83-.83h-17.17c-.48,0-.83,.39-.83,.83v28.86Zm24.8,0c0,.44,.35,.83,.83,.83h15.08c.48,0,.83-.39,.83-.83v-1.26c0-.44-.35-.83-.83-.83h-12.55v-26.76c0-.44-.39-.83-.83-.83h-1.7c-.48,0-.83,.39-.83,.83v28.86Zm18.74-14.38c0,8.72,6.93,15.65,15.65,15.65s15.69-6.93,15.69-15.65-6.97-15.74-15.69-15.74-15.65,7.02-15.65,15.74Zm3.05,0c0-6.93,5.67-12.68,12.6-12.68s12.64,5.75,12.64,12.68-5.71,12.6-12.64,12.6-12.6-5.67-12.6-12.6Zm32.73,0c0,8.72,6.93,15.65,15.65,15.65s15.69-6.93,15.69-15.65-6.97-15.74-15.69-15.74-15.65,7.02-15.65,15.74Zm3.05,0c0-6.93,5.67-12.68,12.6-12.68s12.64,5.75,12.64,12.68-5.71,12.6-12.64,12.6-12.6-5.67-12.6-12.6Zm34.96,14.38c0,.44,.35,.83,.83,.83h1.7c.44,0,.83-.39,.83-.83v-11.11h8.33l5.8,11.55c.09,.17,.31,.39,.7,.39h2.22c.74,0,1.05-.7,.74-1.26l-5.97-11.07c3.79-1.53,6.45-4.88,6.45-8.89,0-5.19-4.27-9.28-9.5-9.28h-11.29c-.48,0-.83,.39-.83,.83v28.86Zm3.44-13.99v-12.51h8.46c3.36,0,6.28,2.83,6.28,6.15,0,3.57-2.92,6.36-6.28,6.36h-8.46Z" />
+                        <path class="logo-accent"
+                            d="M255.23,63.69c0,.44,.39,.83,.83,.83h18.05c.48,0,.83-.39,.83-.83v-1.4c0-.44-.35-.83-.83-.83h-14.38v-.04l16.08-26.02v-.57c0-.44-.39-.83-.83-.83h-17.65c-.44,0-.83,.39-.83,.83v1.4c0,.44,.39,.83,.83,.83h13.73v.13l-15.82,25.72v.78Z" />
+                    </g>
+                </svg>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#oplossingen">Oplossingen</a></li>
+                <li><a href="#hoe-het-werkt">Hoe het werkt</a></li>
+                <li><a href="#voordelen">Voordelen</a></li>
+                <li><a href="#over-ons">Over ons</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:+31342760200" class="nav-phone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                    0342 760 200
+                </a>
+                <a href="#configurator" class="btn btn-primary nav-cta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 3v18M3 12h18" />
+                        <circle cx="12" cy="12" r="10" />
+                    </svg>
+                    Start Configurator
+                </a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-gradient-blob blob-1"></div>
+        <div class="hero-gradient-blob blob-2"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🏠 Vloerverwarming specialist sinds 2018</span>
+                <h1>Warme voeten op <em>elke</em> vloer</h1>
+                <p class="hero-subtitle">Configureer jouw vloerverwarming op maat. Van houten vloer tot beton — binnen
+                    één dag gelegd, zonder hak- of breekwerk.</p>
+                <div class="hero-actions">
+                    <a href="#configurator" class="btn btn-primary btn-lg">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+                        </svg>
+                        Start Configurator
+                    </a>
+                    <a href="#kosten" class="btn btn-outline btn-lg">
+                        Bereken je kosten →
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">2.500+</span>
+                        <span class="stat-label">Tevreden klanten</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">9.4</span>
+                        <span class="stat-label">Klantbeoordeling</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">1 dag</span>
+                        <span class="stat-label">Installatie</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card hero-card-main">
+                    <img src="hero.png" alt="Vloerverwarming installatie">
+                    <div class="hero-card-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        Binnen 1 dag gelegd
+                    </div>
+                </div>
+                <div class="hero-card hero-card-small">
+                    <img src="living.png" alt="Warm woonkamer">
+                    <div class="hero-card-label">Resultaat ✨</div>
+                </div>
+                <div class="hero-floating-badge">
+                    <span class="floating-icon">🔥</span>
+                    <span>Tot 15% meer<br>energiebesparing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                    <span>60 min brandwerend</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 18v-6a9 9 0 0118 0v6" />
+                        <path
+                            d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z" />
+                    </svg>
+                    <span>Geluidsisolerend</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+                        <line x1="4" y1="22" x2="4" y2="15" />
+                    </svg>
+                    <span>Laagste opbouw</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    <span>Robuust systeem</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>Made in Barneveld</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section solutions" id="oplossingen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">[ 01 ] Oplossingen</span>
+                <h2>Vloerverwarming voor <em>elke</em> ondergrond</h2>
+                <p>Of het nu gaat om een houten vloer, beton of zand/cement — wij hebben de perfecte oplossing voor jouw
+                    situatie.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-aos="fade-up">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="4" y="30" width="40" height="4" rx="1" fill="#95c11f" opacity="0.3" />
+                            <rect x="4" y="36" width="40" height="8" rx="1" fill="#95c11f" opacity="0.15" />
+                            <path d="M8 30V18c0-1 .5-2 1.5-2h29c1 0 1.5 1 1.5 2v12" stroke="#95c11f" stroke-width="2"
+                                fill="none" />
+                            <path d="M14 26h4M20 26h4M26 26h4M32 26h4" stroke="#95c11f" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Houten ondervloer</h3>
+                    <p>Revolutionair systeem speciaal voor renovatie en bestaande houten vloeren. Lage opbouw, hoge
+                        prestatie.</p>
+                    <a href="#" class="solution-link">Meer info →</a>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="4" y="28" width="40" height="16" rx="1" fill="#95c11f" opacity="0.15" />
+                            <rect x="4" y="28" width="40" height="4" rx="0" fill="#95c11f" opacity="0.3" />
+                            <circle cx="12" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                            <circle cx="24" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                            <circle cx="36" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                            <path d="M14 24h4M20 24h4M26 24h4M32 24h4" stroke="#95c11f" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Betonnen ondervloer</h3>
+                    <p>Op maat gemaakte platen met sleuven voor jouw betonvloer. Extra isolatie en perfecte
+                        warmteverdeling.</p>
+                    <a href="#" class="solution-link">Meer info →</a>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="4" y="32" width="40" height="12" rx="1" fill="#95c11f" opacity="0.15" />
+                            <path d="M4 32h40" stroke="#95c11f" stroke-width="2" />
+                            <path d="M12 32v-8M20 32v-8M28 32v-8M36 32v-8" stroke="#95c11f" stroke-width="2"
+                                stroke-dasharray="2 2" />
+                            <path d="M8 24h32" stroke="#95c11f" stroke-width="1.5" opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h3>Zand/cement dekvloer</h3>
+                    <p>Traditioneel systeem met ingefreesde sleuven. De massa werkt als warmtebuffer voor constante
+                        temperatuur.</p>
+                    <a href="#" class="solution-link">Meer info →</a>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48">
+                            <rect x="4" y="30" width="40" height="4" rx="1" fill="#95c11f" opacity="0.3" />
+                            <rect x="4" y="36" width="40" height="4" rx="1" fill="#95c11f" opacity="0.15" />
+                            <path d="M10 30v-6h8v6M18 30v-6h8v6M26 30v-6h8v6M34 30v-6h4v6" stroke="#95c11f"
+                                stroke-width="1.5" fill="none" />
+                            <path d="M14 26h0M22 26h0M30 26h0" stroke="#ffb313" stroke-width="3"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Droogbouw</h3>
+                    <p>Geen natte processen nodig — ideaal voor renovatie. Snel en schoon, zonder extra droogtijd.</p>
+                    <a href="#" class="solution-link">Meer info →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="section section-dark how-it-works" id="hoe-het-werkt">
+        <div class="container">
+            <div class="section-header section-header-light">
+                <span class="section-tag">[ 02 ] Hoe het werkt</span>
+                <h2>In 3 stappen naar <em>warme voeten</em></h2>
+                <p>Van eerste contact tot genieten — wij maken het zo eenvoudig mogelijk.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-aos="fade-up">
+                    <div class="step-number">01</div>
+                    <div class="step-image">
+                        <img src="team.png" alt="Contact opnemen">
+                    </div>
+                    <h3>Configureer & ontvang offerte</h3>
+                    <p>Start de configurator, vul je gegevens in en ontvang direct een persoonlijke prijsindicatie.</p>
+                </div>
+                <div class="step-connector">
+                    <svg viewBox="0 0 100 20">
+                        <path d="M0 10 H100" stroke="#95c11f" stroke-width="2" stroke-dasharray="6 4" />
+                    </svg>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="step-number">02</div>
+                    <div class="step-image">
+                        <img src="hero.png" alt="Installatie">
+                    </div>
+                    <h3>Installatie in één dag</h3>
+                    <p>Met prefab platen, een slim legplan en duidelijke instructies leg je de vloerverwarming er snel
+                        in.</p>
+                </div>
+                <div class="step-connector">
+                    <svg viewBox="0 0 100 20">
+                        <path d="M0 10 H100" stroke="#95c11f" stroke-width="2" stroke-dasharray="6 4" />
+                    </svg>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">03</div>
+                    <div class="step-image">
+                        <img src="living.png" alt="Genieten">
+                    </div>
+                    <h3>Geniet van warmte</h3>
+                    <p>Warme voeten en lagere energiekosten. Zonder radiatoren, zonder hak- of breekwerk.</p>
+                </div>
+            </div>
+            <div class="steps-cta">
+                <a href="#configurator" class="btn btn-primary btn-lg">
+                    Start Configurator
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="section advantages" id="voordelen">
+        <div class="container">
+            <div class="advantages-layout">
+                <div class="advantages-content">
+                    <span class="section-tag">[ 03 ] Voordelen</span>
+                    <h2>Waarom <em>R Floorzz</em> kiezen?</h2>
+                    <p class="advantages-intro">Ons revolutionaire systeem combineert innovatie met eenvoud. Ontworpen
+                        en geproduceerd in onze eigen fabriek in Barneveld.</p>
+                    <div class="advantage-list">
+                        <div class="advantage-item">
+                            <div class="advantage-check">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Geluidsisolerende oplossingen</strong>
+                                <p>Uitstekende geluidsdemping voor maximaal comfort</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-check">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>60 minuten brandwerend</strong>
+                                <p>Veiligheid staat voorop met brandwerende materialen</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-check">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Laagste opbouwhoogte</strong>
+                                <p>Minimale opbouw voor elke situatie</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-check">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Duurzame materialen</strong>
+                                <p>Gerecyclede en natuurlijke grondstoffen</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-check">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Tot 15% hogere energie-efficiëntie</strong>
+                                <p>Meer warmte, minder verbruik</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="advantages-visual">
+                    <div class="advantages-image-wrapper">
+                        <img src="living.png" alt="Warm huis met vloerverwarming">
+                        <div class="advantages-badge">
+                            <span class="badge-icon">🌿</span>
+                            <span>100% Duurzaam<br>geproduceerd</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Cost Calculator -->
+    <section class="section section-cta" id="kosten">
+        <div class="cta-gradient-blob"></div>
+        <div class="container">
+            <div class="cta-layout">
+                <div class="cta-content">
+                    <span class="section-tag section-tag-light">[ 04 ] Kostenberekening</span>
+                    <h2>Ontvang direct een <em>prijsindicatie</em></h2>
+                    <p>Vrijblijvend en binnen 2 minuten weet je wat vloerverwarming in jouw situatie kost.</p>
+                    <ul class="cta-checklist">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Direct resultaat op basis van jouw m² en situatie
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Vrijblijvend en binnen 2 minuten klaar
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Offerte daarna met één klik en al ingevuld
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Snel duidelijkheid over planning
+                        </li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <a href="#configurator" class="btn btn-white btn-lg">
+                            Start Configurator
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#kosten" class="btn btn-ghost btn-lg">Bereken kosten</a>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <img src="hero.png" alt="Vloerverwarming systeem">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Team Section -->
+    <section class="section about" id="over-ons">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-image">
+                    <img src="team.png" alt="Team R Floorzz">
+                    <div class="about-experience">
+                        <span class="exp-number">7+</span>
+                        <span class="exp-label">Jaar ervaring</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">[ 05 ] Over R Floorzz</span>
+                    <h2>Innovatie uit <em>Barneveld</em></h2>
+                    <p>R Floorzz is opgericht in 2018 door Jan-Willem van Raaij — ondernemer in hart en nieren. Hij
+                        heeft persoonlijk het systeem, het proces en de productierobot bedacht en gebouwd.</p>
+                    <p>Onze missie: iedereen die vloerverwarming wil, helpen — ongeacht de ondergrond. Met maatwerk,
+                        heldere instructies en een compleet assortiment van duurzame materialen.</p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <strong>Eigen productie</strong>
+                            <span>Prefab in Barneveld</span>
+                        </div>
+                        <div class="highlight">
+                            <strong>Heel Nederland</strong>
+                            <span>Bezorging & installatie</span>
+                        </div>
+                        <div class="highlight">
+                            <strong>Zelf of laten doen</strong>
+                            <span>Eigen monteurs beschikbaar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100" height="33" viewBox="0 0 301.94 109.44"
+                            class="footer-logo">
+                            <g>
+                                <path fill="#95c11f"
+                                    d="M30.62,0h-.84C20.34,0,10.91,.02,1.48,.02H0C.51,1.17,6.03,9.89,8.34,13.38c.55,.83,1.22,1.01,2.16,1.01,8.45-.01,16.89-.02,25.34-.02-2.12-4.75-3.87-9.55-5.23-14.37" />
+                                <path fill="#ffffff"
+                                    d="M99.02,64.52c-12.78-2.37-40.92-13.68-47.34-24.35,1.49,0,2.55,.02,3.6,0,4.37-.08,8.74-.12,13.11-.26,4.36-.14,8.6-.99,12.41-3.19,7.55-4.34,11.92-11.19,10.55-20.5-.9-6.12-4.65-9.93-9.78-12.61C76.2,.81,70.27,.11,64.35,.07,54.1,0,43.84,0,33.59,0c1.4,4.82,3.19,9.62,5.37,14.37,8.87,0,17.74,0,26.61,.02,2.28,0,4.48,.49,6.44,1.81,2.56,1.74,2.95,5.73,.67,7.82-1.98,1.81-4.42,2.53-7.04,2.54-15.42,.03-30.84,.01-46.26,.01h-1.67c.46,.63,.7,1,.98,1.34,13.8,20.47,42.47,37.08,68.33,37.08l11.99-.02c.31-.01,.31-.38,.01-.46" />
+                            </g>
+                        </svg>
+                        <p>Vloerverwarming specialist uit Barneveld. Complete systemen voor elke ondergrond.</p>
+                        <div class="footer-social">
+                            <a href="https://www.linkedin.com/company/rfloorzz" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/rfloorzz/" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com/rfloorzz/" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Vloerverwarming</h4>
+                        <ul>
+                            <li><a href="#">Houten ondervloer</a></li>
+                            <li><a href="#">Betonnen ondervloer</a></li>
+                            <li><a href="#">Zand/cement dekvloer</a></li>
+                            <li><a href="#">Droogbouw</a></li>
+                            <li><a href="#">Verwarmingsplaten</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>R Floorzz</h4>
+                        <ul>
+                            <li><a href="#">Producten</a></li>
+                            <li><a href="#">Over ons</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Vacatures</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul class="footer-contact-list">
+                            <li>Anthonie Fokkerstraat 87</li>
+                            <li>3772 MP Barneveld</li>
+                            <li><a href="tel:+31342760200">T. 0342 760 200</a></li>
+                            <li><a href="mailto:contact@rfloorzz.nl">E. contact@rfloorzz.nl</a></li>
+                        </ul>
+                        <a href="#configurator" class="btn btn-primary btn-sm footer-cta">Start Configurator</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <span>© R Floorzz 2020 – 2026</span>
+                <a href="#">Algemene voorwaarden</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Configurator Modal -->
+    <div class="configurator-overlay" id="configuratorOverlay">
+        <div class="configurator-modal">
+            <button class="configurator-close" id="configuratorClose" aria-label="Sluiten">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+
+            <!-- Progress Bar -->
+            <div class="config-progress">
+                <div class="config-progress-bar" id="configProgressBar"></div>
+                <div class="config-steps-indicator">
+                    <span class="config-step-dot active" data-step="1">1</span>
+                    <span class="config-step-dot" data-step="2">2</span>
+                    <span class="config-step-dot" data-step="3">3</span>
+                    <span class="config-step-dot" data-step="4">4</span>
+                </div>
+            </div>
+
+            <!-- Step 1: Vloertype -->
+            <div class="config-step active" id="configStep1">
+                <div class="config-step-header">
+                    <span class="config-step-tag">Stap 1 van 4</span>
+                    <h2>Welk type ondervloer heb je?</h2>
+                    <p>Selecteer de ondergrond waarop de vloerverwarming geplaatst wordt.</p>
+                </div>
+                <div class="config-floor-grid">
+                    <label class="config-floor-card" data-floor="hout">
+                        <input type="radio" name="floorType" value="hout">
+                        <div class="config-floor-icon">
+                            <svg viewBox="0 0 48 48">
+                                <rect x="4" y="30" width="40" height="4" rx="1" fill="#95c11f" opacity="0.3" />
+                                <rect x="4" y="36" width="40" height="8" rx="1" fill="#95c11f" opacity="0.15" />
+                                <path d="M8 30V18c0-1 .5-2 1.5-2h29c1 0 1.5 1 1.5 2v12" stroke="#95c11f"
+                                    stroke-width="2" fill="none" />
+                                <path d="M14 26h4M20 26h4M26 26h4M32 26h4" stroke="#95c11f" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <strong>Houten ondervloer</strong>
+                        <span>Ideaal voor renovatie</span>
+                    </label>
+                    <label class="config-floor-card" data-floor="beton">
+                        <input type="radio" name="floorType" value="beton">
+                        <div class="config-floor-icon">
+                            <svg viewBox="0 0 48 48">
+                                <rect x="4" y="28" width="40" height="16" rx="1" fill="#95c11f" opacity="0.15" />
+                                <rect x="4" y="28" width="40" height="4" rx="0" fill="#95c11f" opacity="0.3" />
+                                <circle cx="12" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                                <circle cx="24" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                                <circle cx="36" cy="36" r="2" fill="#95c11f" opacity="0.4" />
+                            </svg>
+                        </div>
+                        <strong>Betonnen ondervloer</strong>
+                        <span>Extra isolatie & warmte</span>
+                    </label>
+                    <label class="config-floor-card" data-floor="zandcement">
+                        <input type="radio" name="floorType" value="zandcement">
+                        <div class="config-floor-icon">
+                            <svg viewBox="0 0 48 48">
+                                <rect x="4" y="32" width="40" height="12" rx="1" fill="#95c11f" opacity="0.15" />
+                                <path d="M4 32h40" stroke="#95c11f" stroke-width="2" />
+                                <path d="M12 32v-8M20 32v-8M28 32v-8M36 32v-8" stroke="#95c11f" stroke-width="2"
+                                    stroke-dasharray="2 2" />
+                            </svg>
+                        </div>
+                        <strong>Zand/cement dekvloer</strong>
+                        <span>Constante temperatuur</span>
+                    </label>
+                    <label class="config-floor-card" data-floor="droogbouw">
+                        <input type="radio" name="floorType" value="droogbouw">
+                        <div class="config-floor-icon">
+                            <svg viewBox="0 0 48 48">
+                                <rect x="4" y="30" width="40" height="4" rx="1" fill="#95c11f" opacity="0.3" />
+                                <rect x="4" y="36" width="40" height="4" rx="1" fill="#95c11f" opacity="0.15" />
+                                <path d="M10 30v-6h8v6M18 30v-6h8v6M26 30v-6h8v6M34 30v-6h4v6" stroke="#95c11f"
+                                    stroke-width="1.5" fill="none" />
+                            </svg>
+                        </div>
+                        <strong>Droogbouw</strong>
+                        <span>Snel & schoon</span>
+                    </label>
+                </div>
+                <div class="config-actions">
+                    <div></div>
+                    <button class="btn btn-primary" id="step1Next" disabled>
+                        Volgende
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Oppervlakte -->
+            <div class="config-step" id="configStep2">
+                <div class="config-step-header">
+                    <span class="config-step-tag">Stap 2 van 4</span>
+                    <h2>Hoeveel m² wil je verwarmen?</h2>
+                    <p>Vul de oppervlakte en details in zodat wij een passende offerte kunnen opstellen.</p>
+                </div>
+                <div class="config-form-grid">
+                    <div class="config-field">
+                        <label for="configArea">Oppervlakte (m²) *</label>
+                        <input type="number" id="configArea" min="10" max="500" step="1" placeholder="bijv. 65"
+                            required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configRooms">Aantal kamers *</label>
+                        <input type="number" id="configRooms" min="1" max="20" step="1" placeholder="bijv. 3" required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configBuildYear">Bouwjaar woning</label>
+                        <select id="configBuildYear">
+                            <option value="">— Selecteer —</option>
+                            <option value="voor-1970">Vóór 1970</option>
+                            <option value="1970-1990">1970 – 1990</option>
+                            <option value="1990-2010">1990 – 2010</option>
+                            <option value="na-2010">Na 2010</option>
+                        </select>
+                    </div>
+                    <div class="config-field">
+                        <label for="configSituation">Situatie</label>
+                        <select id="configSituation">
+                            <option value="">— Selecteer —</option>
+                            <option value="nieuwbouw">Nieuwbouw</option>
+                            <option value="renovatie">Renovatie</option>
+                            <option value="verbouwing">Verbouwing</option>
+                        </select>
+                    </div>
+                    <div class="config-field config-field-full">
+                        <label for="configNotes">Opmerkingen (optioneel)</label>
+                        <textarea id="configNotes" rows="3"
+                            placeholder="Bijzonderheden over je woning of wensen..."></textarea>
+                    </div>
+                </div>
+                <div class="config-actions">
+                    <button class="btn btn-outline config-back" data-back="1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7" />
+                        </svg>
+                        Terug
+                    </button>
+                    <button class="btn btn-primary" id="step2Next" disabled>
+                        Volgende
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 3: Klantgegevens -->
+            <div class="config-step" id="configStep3">
+                <div class="config-step-header">
+                    <span class="config-step-tag">Stap 3 van 4</span>
+                    <h2>Jouw gegevens</h2>
+                    <p>Vul je contactgegevens in zodat wij de offerte kunnen personaliseren.</p>
+                </div>
+                <div class="config-form-grid">
+                    <div class="config-field">
+                        <label for="configFirstName">Voornaam *</label>
+                        <input type="text" id="configFirstName" placeholder="Jan" required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configLastName">Achternaam *</label>
+                        <input type="text" id="configLastName" placeholder="de Vries" required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configEmail">E-mailadres *</label>
+                        <input type="email" id="configEmail" placeholder="jan@voorbeeld.nl" required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configPhone">Telefoonnummer *</label>
+                        <input type="tel" id="configPhone" placeholder="06 1234 5678" required>
+                    </div>
+                    <div class="config-field">
+                        <label for="configAddress">Straat + huisnummer</label>
+                        <input type="text" id="configAddress" placeholder="Kerkstraat 12">
+                    </div>
+                    <div class="config-field">
+                        <label for="configPostcode">Postcode</label>
+                        <input type="text" id="configPostcode" placeholder="3772 MP">
+                    </div>
+                    <div class="config-field">
+                        <label for="configCity">Plaats</label>
+                        <input type="text" id="configCity" placeholder="Barneveld">
+                    </div>
+                </div>
+                <div class="config-actions">
+                    <button class="btn btn-outline config-back" data-back="2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7" />
+                        </svg>
+                        Terug
+                    </button>
+                    <button class="btn btn-primary" id="step3Next" disabled>
+                        Bekijk overzicht
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 4: Overzicht -->
+            <div class="config-step" id="configStep4">
+                <div class="config-step-header">
+                    <span class="config-step-tag">Stap 4 van 4</span>
+                    <h2>Jouw configuratie</h2>
+                    <p>Controleer je gegevens en download je persoonlijke offerte als PDF.</p>
+                </div>
+                <div class="config-summary">
+                    <div class="config-summary-section">
+                        <h4>🏠 Vloergegevens</h4>
+                        <div class="config-summary-row">
+                            <span>Vloertype</span>
+                            <strong id="summaryFloor">—</strong>
+                        </div>
+                        <div class="config-summary-row">
+                            <span>Oppervlakte</span>
+                            <strong id="summaryArea">—</strong>
+                        </div>
+                        <div class="config-summary-row">
+                            <span>Aantal kamers</span>
+                            <strong id="summaryRooms">—</strong>
+                        </div>
+                        <div class="config-summary-row" id="summaryBuildYearRow">
+                            <span>Bouwjaar</span>
+                            <strong id="summaryBuildYear">—</strong>
+                        </div>
+                        <div class="config-summary-row" id="summarySituationRow">
+                            <span>Situatie</span>
+                            <strong id="summarySituation">—</strong>
+                        </div>
+                    </div>
+                    <div class="config-summary-section">
+                        <h4>👤 Contactgegevens</h4>
+                        <div class="config-summary-row">
+                            <span>Naam</span>
+                            <strong id="summaryName">—</strong>
+                        </div>
+                        <div class="config-summary-row">
+                            <span>E-mail</span>
+                            <strong id="summaryEmail">—</strong>
+                        </div>
+                        <div class="config-summary-row">
+                            <span>Telefoon</span>
+                            <strong id="summaryPhone">—</strong>
+                        </div>
+                        <div class="config-summary-row" id="summaryAddressRow">
+                            <span>Adres</span>
+                            <strong id="summaryAddress">—</strong>
+                        </div>
+                    </div>
+                    <div class="config-summary-note" id="summaryNotesSection" style="display:none">
+                        <h4>📝 Opmerkingen</h4>
+                        <p id="summaryNotes"></p>
+                    </div>
+                </div>
+                <div class="config-actions config-actions-final">
+                    <button class="btn btn-outline config-back" data-back="3">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7" />
+                        </svg>
+                        Terug
+                    </button>
+                    <button class="btn btn-primary btn-lg" id="downloadPDF">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                        </svg>
+                        Download Offerte (PDF)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

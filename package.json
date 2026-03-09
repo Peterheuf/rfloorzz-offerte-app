@@ -1,0 +1,11 @@
+{
+  "name": "rfloorzz-offerte-app",
+  "version": "1.0.0",
+  "description": "R Floorzz Configurator",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
