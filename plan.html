@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R Floorzz — Plan 2.0 Digitale Transformatie</title>
+    <meta name="description"
+        content="Ontdek de toekomst van de R Floorzz configurator. Maak doe-het-zelvers succesvol met een 100% foutloos 'Ikea-stijl' legplan door middel van AI en AR.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Extra styling for Plan 2.0 Presentation */
+        body {
+            background-color: #fafafa;
+        }
+
+        .plan-hero {
+            padding: 160px 0 80px;
+            background-color: #121212;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .plan-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: radial-gradient(circle at center, rgba(149, 193, 31, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .plan-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .plan-hero h1 em {
+            color: #95c11f;
+            font-style: italic;
+        }
+
+        .plan-hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            position: relative;
+            z-index: 2;
+        }
+
+        .plan-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Vision Section */
+        .vision-section {
+            padding: 80px 0;
+            background: white;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .vision-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .vision-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+            color: #121212;
+        }
+
+        .vision-content p {
+            font-size: 1.1rem;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+
+        .vision-value {
+            display: flex;
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .value-box {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 24px;
+            border-radius: 16px;
+            border-left: 4px solid #95c11f;
+        }
+
+        .value-box h4 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #121212;
+        }
+
+        .value-box p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* Process Flow */
+        .process-section {
+            padding: 100px 0;
+        }
+
+        .process-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .process-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .process-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            position: relative;
+        }
+
+        .process-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 32px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            position: relative;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .process-card::before {
+            content: attr(data-step);
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background: #121212;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            border: 4px solid #fafafa;
+        }
+
+        .process-card h3 {
+            margin: 24px 0 16px;
+            font-size: 1.4rem;
+        }
+
+        .process-card p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Option Dive-ins */
+        .option-deepdive {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .option-deepdive.dark {
+            background: #121212;
+            color: white;
+        }
+
+        .option-deepdive.dark p,
+        .option-deepdive.dark li {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .option-deepdive.dark h2 {
+            color: white;
+        }
+
+        .deepdive-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .deepdive-grid.reverse {
+            direction: rtl;
+        }
+
+        .deepdive-grid.reverse>* {
+            direction: ltr;
+        }
+
+        /* Mockup Builder (Browser) */
+        .mockup-browser {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .mockup-browser-header {
+            background: #f1f1f1;
+            padding: 12px 16px;
+            display: flex;
+            gap: 8px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .mockup-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .mockup-browser-body {
+            height: 350px;
+            background-color: #f9f9f9;
+            background-image:
+                linear-gradient(#e5e5e5 1px, transparent 1px),
+                linear-gradient(90deg, #e5e5e5 1px, transparent 1px);
+            background-size: 40px 40px;
+            position: relative;
+            padding: 40px;
+        }
+
+        .mock-room {
+            width: 100%;
+            height: 100%;
+            border: 2px solid #555;
+            background: rgba(149, 193, 31, 0.1);
+            position: relative;
+        }
+
+        .mock-obstacle {
+            width: 80px;
+            height: 120px;
+            background: rgba(255, 0, 0, 0.4);
+            border: 1px solid red;
+            position: absolute;
+            top: 40px;
+            left: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: darkred;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .mock-manifold {
+            width: 24px;
+            height: 24px;
+            background: #121212;
+            border-radius: 4px;
+            position: absolute;
+            bottom: -12px;
+            right: 40px;
+            border: 2px solid white;
+        }
+
+        /* Mockup Phone (AR) */
+        .mockup-phone-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .mockup-phone {
+            width: 260px;
+            height: 520px;
+            background: #000;
+            border-radius: 40px;
+            border: 10px solid #333;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mockup-phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 24px;
+            background: #333;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            z-index: 10;
+        }
+
+        .mockup-phone-screen {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Simulated AR view */
+        .mockup-ar-grid {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background-image:
+                linear-gradient(rgba(149, 193, 31, 0.3) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(149, 193, 31, 0.3) 1px, transparent 1px);
+            background-size: 30px 30px;
+            transform: perspective(300px) rotateX(60deg);
+            transform-origin: bottom;
+        }
+
+        .mockup-ar-scanline {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: #95c11f;
+            box-shadow: 0 0 15px #95c11f;
+            animation: scan 3s infinite linear;
+        }
+
+        @keyframes scan {
+            0% {
+                top: 10%;
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            90% {
+                opacity: 1;
+            }
+
+            100% {
+                top: 90%;
+                opacity: 0;
+            }
+        }
+
+        .mockup-ar-ui {
+            position: absolute;
+            bottom: 30px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 12px 24px;
+            border-radius: 100px;
+            color: white;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Result mock */
+        .result-mock {
+            margin-top: 40px;
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #eee;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .res-line {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+
+        .res-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+        }
+
+        /* Disclaimer Section */
+        .disclaimer-section {
+            padding: 80px 0;
+            background: #fff8eb;
+            border-top: 1px solid rgba(245, 166, 35, 0.2);
+        }
+
+        .disclaimer-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            border-left: 6px solid #f5a623;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .disclaimer-box h3 {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 0;
+            color: #121212;
+        }
+
+        .disclaimer-box h3 svg {
+            width: 28px;
+            height: 28px;
+            stroke: #f5a623;
+        }
+
+        .disclaimer-box p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+
+            .vision-grid,
+            .deepdive-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .process-card {
+                margin-bottom: 24px;
+            }
+
+            .deepdive-grid.reverse>div:first-child {
+                order: 2;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar" style="background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 301.94 109.44">
+                    <g class="brand">
+                        <path class="logo-accent"
+                            d="M30.62,0h-.84C20.34,0,10.91,.02,1.48,.02H0C.51,1.17,6.03,9.89,8.34,13.38c.55,.83,1.22,1.01,2.16,1.01,8.45-.01,16.89-.02,25.34-.02-2.12-4.75-3.87-9.55-5.23-14.37" />
+                        <path class="logo-white" style="fill:#121212;"
+                            d="M99.02,64.52c-12.78-2.37-40.92-13.68-47.34-24.35,1.49,0,2.55,.02,3.6,0,4.37-.08,8.74-.12,13.11-.26,4.36-.14,8.6-.99,12.41-3.19,7.55-4.34,11.92-11.19,10.55-20.5-.9-6.12-4.65-9.93-9.78-12.61C76.2,.81,70.27,.11,64.35,.07,54.1,0,43.84,0,33.59,0c1.4,4.82,3.19,9.62,5.37,14.37,8.87,0,17.74,0,26.61,.02,2.28,0,4.48,.49,6.44,1.81,2.56,1.74,2.95,5.73,.67,7.82-1.98,1.81-4.42,2.53-7.04,2.54-15.42,.03-30.84,.01-46.26,.01h-1.67c.46,.63,.7,1,.98,1.34,13.8,20.47,42.47,37.08,68.33,37.08l11.99-.02c.31-.01,.31-.38,.01-.46" />
+                        <path class="logo-accent"
+                            d="M281.37,63.69c0,.44,.39,.83,.83,.83h18.05c.48,0,.83-.39,.83-.83v-1.4c0-.44-.35-.83-.83-.83h-14.38v-.04l16.08-26.02v-.57c0-.44-.39-.83-.83-.83h-17.65c-.44,0-.83,.39-.83,.83v1.4c0,.44,.39,.83,.83,.83h13.73v.13l-15.82,25.72v.78Z" />
+                        <path class="logo-white" style="fill:#121212;"
+                            d="M110.01,63.69c0,.44,.35,.83,.83,.83h1.7c.44,0,.83-.39,.83-.83v-11.9h12.51c.44,0,.83-.39,.83-.83v-1.26c0-.44-.39-.83-.83-.83h-12.51v-11.94h14.65c.48,0,.83-.39,.83-.83v-1.26c0-.44-.35-.83-.83-.83h-17.17c-.48,0-.83,.39-.83,.83v28.86Zm24.8,0c0,.44,.35,.83,.83,.83h15.08c.48,0,.83-.39,.83-.83v-1.26c0-.44-.35-.83-.83-.83h-12.55v-26.76c0-.44-.39-.83-.83-.83h-1.7c-.48,0-.83,.39-.83,.83v28.86Zm18.74-14.38c0,8.72,6.93,15.65,15.65,15.65s15.69-6.93,15.69-15.65-6.97-15.74-15.69-15.74-15.65,7.02-15.65,15.74Zm3.05,0c0-6.93,5.67-12.68,12.6-12.68s12.64,5.75,12.64,12.68-5.71,12.6-12.64,12.6-12.6-5.67-12.6-12.6Zm32.73,0c0,8.72,6.93,15.65,15.65,15.65s15.69-6.93,15.69-15.65-6.97-15.74-15.69-15.74-15.65,7.02-15.65,15.74Zm3.05,0c0-6.93,5.67-12.68,12.6-12.68s12.64,5.75,12.64,12.68-5.71,12.6-12.64,12.6-12.6-5.67-12.6-12.6Zm34.96,14.38c0,.44,.35,.83,.83,.83h1.7c.44,0,.83-.39,.83-.83v-11.11h8.33l5.8,11.55c.09,.17,.31,.39,.7,.39h2.22c.74,0,1.05-.7,.74-1.26l-5.97-11.07c3.79-1.53,6.45-4.88,6.45-8.89,0-5.19-4.27-9.28-9.5-9.28h-11.29c-.48,0-.83,.39-.83,.83v28.86Zm3.44-13.99v-12.51h8.46c3.36,0,6.28,2.83,6.28,6.15,0,3.57-2.92,6.36-6.28,6.36h-8.46Z" />
+                        <path class="logo-accent"
+                            d="M255.23,63.69c0,.44,.39,.83,.83,.83h18.05c.48,0,.83-.39,.83-.83v-1.4c0-.44-.35-.83-.83-.83h-14.38v-.04l16.08-26.02v-.57c0-.44-.39-.83-.83-.83h-17.65c-.44,0-.83,.39-.83,.83v1.4c0,.44,.39,.83,.83,.83h13.73v.13l-15.82,25.72v.78Z" />
+                    </g>
+                </svg>
+            </a>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-outline" style="border-color: #eee; color: #333;">
+                    Terug naar Home
+                </a>
+                <a href="index.html#configurator" class="btn btn-primary nav-cta">
+                    Huidige Configurator
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="plan-hero">
+        <div class="plan-container">
+            <h1>De volgende stap is <em>Autonomie</em></h1>
+            <p>Wat als de consument niet alleen een globale prijs krijgt, maar zelf de architect van zijn eigen
+                vloerverwarming wordt? Plan 2.0 draait om een volautomatische AI-generator voor legplannen en offertes.
+            </p>
+        </div>
+    </section>
+
+    <!-- Vision / Business Value -->
+    <section class="vision-section">
+        <div class="plan-container vision-grid">
+            <div class="vision-content">
+                <h2>Waarom Plan 2.0 voor R Floorzz?</h2>
+                <p>De Doe-Het-Zelf (DIY) markt is enorm, maar consumenten zijn vaak bang voor de technische uitvoering.
+                    "Kom ik wel uit met mijn buis? Waar begin ik? Heb ik wel genoeg R Floorzz elementen besteld?"</p>
+                <p>Door de meetfouten en rekenangst weg te nemen, verkoop je met Plan 2.0 geen materiaal meer, maar
+                    <strong>zelfvertrouwen en garantie</strong>.</p>
+
+                <div class="vision-value">
+                    <div class="value-box">
+                        <h4>Dalende Support</h4>
+                        <p>Geen paniek-telefoontjes meer van doe-het-zelvers die onzeker zijn over de lay-out.</p>
+                    </div>
+                    <div class="value-box">
+                        <h4>Absolute USP</h4>
+                        <p>Niemand in de markt biedt een volautomatisch, foutloos 'Ikea-stijl' legplan direct in de
+                            browser aan.</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <!-- Mockup of the final result booklet -->
+                <div
+                    style="background: white; border-radius: 12px; padding: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); transform: rotate(2deg);">
+                    <div
+                        style="border-bottom: 2px solid #95c11f; padding-bottom: 12px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center;">
+                        <strong style="font-size: 1.2rem;">Het R Floorzz Legplan</strong>
+                        <span style="color: #95c11f; font-weight: bold;">Stap 3 van 7</span>
+                    </div>
+                    <div
+                        style="height: 200px; background: #f9f9f9; border: 1px dashed #ccc; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <svg viewBox="0 0 100 100" style="width: 150px; height: 150px; opacity: 0.5;">
+                            <!-- Mock floorplan lines -->
+                            <rect x="10" y="10" width="80" height="80" fill="none" stroke="#333" stroke-width="2" />
+                            <path d="M 20 20 Q 50 20 50 50 T 80 80" fill="none" stroke="#95c11f" stroke-width="4" />
+                            <circle cx="20" cy="20" r="4" fill="#333" />
+                        </svg>
+                    </div>
+                    <h4 style="margin: 0 0 8px;">Groep 3 aanleggen (Blauwe Buis)</h4>
+                    <p style="margin: 0; color: #666; font-size: 0.9rem;">Pak rol 3 (blauwe sticker). Sluit deze aan op
+                        poort 3 van de verdeler en volg de knalgroene lijn op deze tekening.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The 3 Step Process -->
+    <section class="process-section" style="background: #f8f9fa;">
+        <div class="plan-container">
+            <div class="process-header">
+                <h2>Hoe de Engine werkt</h2>
+                <p style="color: #666; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Of de klant nu zelf tekent
+                    of met de camera scant, het proces op de achtergrond is hetzelfde.</p>
+            </div>
+            <div class="process-cards">
+                <div class="process-card" data-step="1">
+                    <h3>Input</h3>
+                    <p>De klant levert de X en Y coördinaten van de muren, deelt obstakels (b.v. een kookeiland) en
+                        kiest de plek voor de verdeler.</p>
+                </div>
+                <div class="process-card" data-step="2">
+                    <h3>Pathfinding Algoritme</h3>
+                    <p>Onze unieke R Floorzz server-engine berekent het ideale legpatroon (slakkenhuis) en deelt routes
+                        op in groepen van maximaal 100 meter.</p>
+                </div>
+                <div class="process-card" data-step="3">
+                    <h3>Output Generatie</h3>
+                    <p>Het algoritme wekt exact de benodigde R Floorzz freesplaten, meters buis en randisolatie op en
+                        zet dit om in een PDF handleiding en web-offerte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Option 1 Deep Dive -->
+    <section class="option-deepdive">
+        <div class="plan-container deepdive-grid">
+            <div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 24px;">Optie 1: De
+                    Browser Teken-Tool</h2>
+                <p style="color: #555; line-height: 1.7; font-size: 1.1rem; margin-bottom: 24px;">
+                    Een zeer toegankelijke manier voor consumenten om direct op een PC of tablet hun ruimte uit te
+                    tekenen. Via een interactief canvas tekent de consument zijn kamer, exact op de centimeter.
+                </p>
+                <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 16px;">
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>Makkelijk te bouwen:</strong> Kan volledig gerealiseerd worden in React/Next.js binnen
+                        de huidige web-omgeving.
+                    </li>
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>Obstakel beheer:</strong> Maak makkelijk "rode vierkanten" om kasten en kookeilanden aan
+                        te duiden.
+                    </li>
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>Aansprakelijkheid:</strong> De klant voert zelf de maten in en is daarmee
+                        zelfverantwoordelijk voor afwijkingen.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mockup drawing tool -->
+            <div class="mockup-browser">
+                <div class="mockup-browser-header">
+                    <div class="mockup-dot" style="background: #ff5f56;"></div>
+                    <div class="mockup-dot" style="background: #ffbd2e;"></div>
+                    <div class="mockup-dot" style="background: #27c93f;"></div>
+                </div>
+                <div class="mockup-browser-body">
+                    <div class="mock-room">
+                        <div class="mock-obstacle">Kookeiland</div>
+                        <div class="mock-manifold"></div>
+                        <span style="position: absolute; bottom: 8px; right: 80px; font-weight: bold; color: #555;">Kies
+                            verdeler locatie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Option 2 Deep Dive -->
+    <section class="option-deepdive dark">
+        <div class="plan-container deepdive-grid reverse">
+            <div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 24px;">Optie 2:
+                    WebXR Camera Scan</h2>
+                <p style="font-size: 1.1rem; line-height: 1.7; margin-bottom: 24px;">
+                    Een high-end, futuristic aanpak waarbij consumenten via de mobiele browser (geen App nodig) de vloer
+                    kunnen scannen.
+                </p>
+                <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 16px;">
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>Extreme WOW-factor:</strong> Positieve schokreactie bij klanten wat het "Premium merk"
+                        imago enorm versterkt.
+                    </li>
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>Geen Rekenangst:</strong> De LiDAR- of camera-sensoren meten de afstand accurater dan
+                        een consument met een slap lintje.
+                    </li>
+                    <li style="display: flex; gap: 12px; align-items: flex-start;">
+                        <svg viewBox="0 0 24 24"
+                            style="width: 24px; height: 24px; fill: none; stroke: #95c11f; stroke-width: 3; flex-shrink: 0;">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <strong>100% Conversie Focus:</strong> Een veel snellere loop-tijd dan zelf vakjes tekenen.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mockup Phone with AR -->
+            <div class="mockup-phone-container">
+                <div class="mockup-phone">
+                    <div class="mockup-phone-notch"></div>
+                    <div class="mockup-phone-screen">
+                        <div
+                            style="position: absolute; top: 60px; color: white; text-align: center; width: 100%; font-weight: bold; z-index: 10;">
+                            Richt op de grens van de vloer
+                        </div>
+                        <div class="mockup-ar-grid"></div>
+                        <div class="mockup-ar-scanline"></div>
+                        <div class="mockup-ar-ui">
+                            + Zet Hoekpunt
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Disclaimer -->
+    <section class="disclaimer-section">
+        <div class="plan-container">
+            <div class="disclaimer-box">
+                <h3>
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                        </path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                    Disclaimer Technische Haalbaarheid
+                </h3>
+                <p>
+                    Het realiseren van een automatische "Legplan-Generator" inclusief pathfinding algoritmes voor buizen
+                    of een Web-based Augmented Reality scanner is <strong>technisch zeer goed haalbaar</strong> met de
+                    hedendaagse web-technieken (zoals WebXR en Next.js Canvas APIs).
+                    <br><br>
+                    Echter, dit is een significant custom R&D softwaredomein. Dergelijke engines kunnen in complexiteit
+                    sterk toenemen, zeker als algoritmes perfecte bochten of uitsluitingen in onregelmatige ruimtes
+                    moeten berekenen. Een project van deze omvang vereist een gedegen <em>Proof of Concept (PoC)</em>
+                    fase waarin we de nauwkeurigheid van het leg-algoritme wiskundig moeten testen en finetunen voordat
+                    het direct gelinkt kan worden aan een e-commerce bestelknop.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact" style="background: #121212; padding: 40px 0; border: none; margin-top: 0;">
+        <div class="container" style="text-align: center;">
+            <a href="index.html#configurator" class="btn btn-primary btn-lg" style="margin-bottom: 24px;">
+                Ontdek de Configurator Basic
+            </a>
+            <p style="color: rgba(255,255,255,0.4); margin: 0;">R Floorzz Concept Pitch — Ontworpen voor R Floorzz.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
